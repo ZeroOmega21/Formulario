@@ -1,0 +1,101 @@
+/* Configuración General */
+body {
+    background-color: #f0f4f8; /* Azul pastel muy claro */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    color: #555;
+}
+
+h1, h2 {
+    color: #7a9eb1; /* Azul grisáceo pastel */
+    text-align: center;
+}
+
+/* Contenedor del Formulario y Resultados */
+fieldset, .resultado-container {
+    background-color: #ffffff;
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0,05);
+    padding: 30px;
+    max-width: 500px;
+    width: 90%;
+}
+
+legend {
+    background-color: #d1e8e2; /* Verde menta pastel */
+    color: #4d7c71;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 0.9em;
+}
+
+/* Diseño de la Tabla (dentro del form) */
+table {
+    width: 100%;
+    border-spacing: 0 15px;
+}
+
+td {
+    padding: 5px;
+}
+
+label {
+    font-weight: 600;
+    color: #8e9aaf;
+}
+
+/* Estilo de los Inputs y Textarea */
+input[type="text"],
+input[type="email"],
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #e1e8ed;
+    border-radius: 8px;
+    background-color: #fbfcfd;
+    transition: border-color 0.3s ease;
+    box-sizing: border-box; /* Asegura que el padding no desborde */
+}
+
+input:focus, textarea:focus {
+    outline: none;
+    border-color: #a3c4f3; /* Azul suave al enfocar */
+}
+
+/* Botón de Enviar */
+input[type="submit"] {
+    background-color: #ffcfd2; /* Rosa pastel */
+    color: #a05055;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 25px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s, background-color 0.3s;
+    width: 100%;
+    font-size: 1em;
+    margin-top: 10px;
+}
+
+input[type="submit"]:hover {
+    background-color: #f1c0c3;
+    transform: translateY(-2px);
+}
+
+/* Estilos para procesar.php */
+.dato-item {
+    margin-bottom: 10px;
+    padding: 10px;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.dato-label {
+    font-weight: bold;
+    color: #7a9eb1;
+}
